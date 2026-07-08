@@ -10,7 +10,7 @@ const app = express();
 app.use(express.json())
 
 app.use(cors({
-    origin:'*',
+    origin:'* ,[https://tasks-backend-sandy.vercel.app/]',
     methods:['GET','PUT','POST','DELETE'],
     allowedHeaders:["Content-Type","auth-token"]
 }))
